@@ -1,0 +1,50 @@
+<?php include 'forms.php';?>
+<!DOCTYPE html>
+<html>
+    <head>
+        <Title>Feedback and Contact form</Title>
+        <link rel="stylesheet" type="text/css" href="custom.css">
+        <script src="code.js"></script>
+    
+    </head>
+    <body>
+        <nav class = "container">
+    <div class = "personalinfo">
+    
+        <h1 >Nicolás Madroñero</h1>
+        <p>
+          nicolasmadronero4@gmail.com
+          </p>
+        <p> (+1)6473932781
+        </p>
+        </div>
+        <div class = "menu" >
+                <a href = "index.html" onmouseover = "cca()" onmouseout = "rca()" id = "optA">About</a>
+                <a href = "projects.html" onmouseover = "ccb()" onmouseout = "rcb()" id = "optB">Projects</a>
+                <a href = "#certificates"  onclick = "commingsoon()" onmouseover = "ccc()" onmouseout = "rcc()" id = "optC">Certificates</a>
+                <a href = "coursework.html" onmouseover = "ccd()" onmouseout = "rcd()" id = "optD">Coursework</a>
+                <a href = "#Form"  onclick = "commingsoon()" onmouseover = "cce()" onmouseout = "rce()" id = "optE">Contact Me</a>
+             </div>
+        </nav>
+
+        <section>
+            <h3>Comming Soon!!</h3>
+            <form action = "forms.php" method = "post">
+                <fieldset>
+                    <legend>Anything Form</legend>
+                    <Label for="user_email">Email: </Label>
+                    <input type="text" id="user_email" name="user_email" />
+                    <span >* <?php echo htmlspecialchars($emailErr); ?></span>
+                    <br>
+                        
+                    <br>
+                    
+                </fieldset>
+                <button type="submit" onclick = "showEmail()">Submit</button>
+            </form>
+            
+        </section>
+        
+        <p><?php echo htmlspecialchars($email); ?></p>
+    </body>s
+</html>
